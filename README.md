@@ -10,3 +10,5 @@ project insights:-
 3.one click view creates more revenue than purchase or cart.
 
 
+please access the file in below mentioned link:-
+https://drive.google.com/file/d/1vXQDO-4q3iCtazwTaJPhlfpCXBCDWixF/view?usp=drive_link
